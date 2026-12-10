@@ -2,14 +2,14 @@
 // Los datos entre corchetes deben reemplazarse por la información real de la empresa.
 
 const ENTIDAD = {
-  razon: '[RAZÓN SOCIAL]',
-  ruc: '[RUC]',
-  domicilio: '[DOMICILIO]',
-  correo: '[CORREO DE CONTACTO]',
-  url: '[URL]',
+  razon: 'GLOBAL FUNDING S.A.C.',
+  ruc: '20610854533',
+  domicilio: 'Calle Antequera 777, piso 6, San Isidro',
+  correo: 'inversionista@globalfunding.com.pe',
+  url: 'https://pieroduenas-prog.github.io/gf-ficha-registro/',
 };
 
-const AVISO = 'BORRADOR – pendiente de revisión legal. Los datos entre corchetes se completarán con la información de la empresa.';
+const AVISO = 'BORRADOR – pendiente de revisión legal.';
 
 export const TERMINOS = {
   titulo: 'Términos y Condiciones de Uso',
